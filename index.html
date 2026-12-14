@@ -194,6 +194,74 @@ td small{color:var(--grijs);display:block}
 .melding{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--inkt);color:#fff;padding:10px 16px;border-radius:9px;font-size:13px;z-index:40}
 .laden{color:var(--licht);padding:40px 0;text-align:center}
 
+
+/* Popup */
+.geen-scroll{overflow:hidden}
+.popup-achter{position:fixed;inset:0;background:rgba(28,38,33,.5);z-index:60;display:flex;align-items:center;justify-content:center;padding:20px;animation:vervaag .15s ease-out}
+.popup{background:var(--vlak);border-radius:16px;width:100%;max-width:520px;max-height:calc(100vh - 40px);display:flex;flex-direction:column;box-shadow:0 24px 60px rgba(0,0,0,.25);animation:omhoog .2s ease-out}
+.popup.breed{max-width:680px}
+.popup.frame{max-width:640px;height:min(760px,calc(100vh - 40px))}
+.popup-kop{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px;border-bottom:1px solid var(--lijn)}
+.popup-kop h2{font-size:16px;margin:0}
+.popup-sluit{border:0;background:var(--zacht);border-radius:8px;width:32px;height:32px;display:flex;align-items:center;justify-content:center}
+.popup-inhoud{padding:18px 20px 20px;overflow-y:auto;flex:1}
+.popup.frame .popup-inhoud{padding:0;overflow:hidden}
+.popup iframe{width:100%;height:100%;border:0;display:block;border-radius:0 0 16px 16px}
+.popup-knoppen{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;margin-top:16px}
+.popup-knoppen.links,.taak-knoppen.links{justify-content:flex-start}
+.popup-onder{margin:0 0 14px}.popup-onder span{color:var(--grijs);font-size:13px}
+.popup-titel{margin-bottom:14px}.popup-titel h3{margin:0;font-size:20px}.popup-titel span{color:var(--grijs)}
+.popup h4{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--grijs);margin:18px 0 8px}
+.veld-label{display:block;font-size:13px;font-weight:600;margin:12px 0 6px}
+.veld-hulp{color:var(--grijs);font-size:12.5px;margin:6px 0 0}
+textarea.veld{resize:vertical;line-height:1.5}
+.fout{color:var(--rood);font-size:13px;margin:10px 0 0}
+.formulier{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+.twee{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.vinkje{display:flex;gap:8px;align-items:center;margin-top:12px;font-size:13px}
+.gelukt{text-align:center;padding:10px 0}.gelukt svg{width:40px;height:40px;color:var(--groen)}.gelukt h3{margin:8px 0 4px}
+.citaat{background:var(--koper-zacht);border-radius:10px;padding:12px 14px;white-space:pre-wrap;line-height:1.55;margin-bottom:14px}
+.citaat small{display:block;color:var(--koper-donker);font-weight:600;font-size:12px;margin-bottom:4px}
+.gegevens{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px}
+.gegeven > span{display:block;color:var(--grijs);font-size:12px}
+.tipblok{background:var(--zacht);border-radius:10px;padding:12px 14px;margin-top:14px;font-size:13px}.tipblok b{display:block;margin-bottom:2px}
+.notitie{background:var(--zacht);border-left:3px solid var(--koper);border-radius:6px;padding:8px 12px;margin:6px 0;white-space:pre-wrap;font-size:13px}
+.notitie small{display:block;color:var(--grijs);font-size:11.5px}
+.mini-rij{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--lijn);font-size:13px}
+.mini-rij small{display:block;color:var(--grijs)}
+.mini-rij > span:last-child{white-space:nowrap;text-align:right}
+.link-knop{background:none;border:0;padding:0;font-weight:700;text-align:left;color:var(--inkt);text-decoration:underline;text-decoration-color:var(--koper-balk);text-underline-offset:3px}
+.link-knop:hover{text-decoration-color:var(--koper)}
+.wens{background:none;border:0;padding:0;text-align:left;display:block;width:100%}
+.wens small{display:block;color:var(--grijs)}
+.wens .lees{font-size:12px;font-weight:600;color:var(--koper-donker)}
+.wens:hover b{text-decoration:underline}
+.kop-rechts{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--lijn);margin-bottom:16px}
+.tabs button{display:flex;align-items:center;gap:7px;border:0;background:none;padding:10px 14px;font-weight:600;color:var(--grijs);border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabs button svg{width:16px;height:16px}
+.tabs button.actief{color:var(--inkt);border-bottom-color:var(--koper)}
+.tabs small{background:var(--zacht);border-radius:10px;padding:0 7px;font-size:11px}
+.review{padding:14px 0;border-top:1px solid var(--lijn)}.review:first-of-type{border-top:0}
+.review-kop{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.review-kop em{font-style:normal;color:var(--licht);font-size:12px}
+.review p{margin:6px 0 10px;color:#3A4540}
+.kosten-blok{margin-top:18px;border-top:1px solid rgba(255,255,255,.12);padding-top:12px;font-size:13px}
+.kosten-blok div{display:flex;justify-content:space-between;gap:12px;padding:4px 0;color:#C9D0CC}
+.kosten-blok b{color:#fff;font-variant-numeric:tabular-nums}
+.kosten-blok .streep{border-top:1px solid rgba(255,255,255,.12);margin-top:4px;padding-top:8px}
+/* Uitleg bij aanwijzen */
+.tip{position:fixed;z-index:70;pointer-events:none;background:var(--inkt);color:#fff;border-radius:9px;padding:8px 11px;font-size:12.5px;line-height:1.45;box-shadow:0 8px 20px rgba(0,0,0,.2);max-width:260px}
+.tip-koper{color:var(--koper-licht)}.tip-grijs{color:#AEB8B3}
+.staaf rect.staaf-omzet{transition:opacity .15s;transform-box:fill-box;transform-origin:bottom;animation:groei .6s cubic-bezier(.2,.7,.3,1) both}
+.grafiek:hover .staaf rect.staaf-omzet{opacity:.55}
+.grafiek .staaf:hover rect.staaf-omzet{opacity:1}
+.balk-vul{width:var(--b);animation:balk .7s cubic-bezier(.2,.7,.3,1) both}
+.balk-rij{cursor:default}
+@keyframes groei{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes balk{from{width:0}to{width:var(--b)}}
+@keyframes vervaag{from{opacity:0}}
+@keyframes omhoog{from{opacity:0;transform:translateY(10px)}}
+@media (prefers-reduced-motion:reduce){.staaf rect.staaf-omzet,.balk-vul,.popup,.popup-achter{animation:none}}
 @media (max-width:1100px){.r4{grid-template-columns:repeat(2,minmax(0,1fr))}.r3{grid-template-columns:repeat(2,minmax(0,1fr))}.r2,.r2g,.held{grid-template-columns:1fr}}
 @media (max-width:760px){
   .app{grid-template-columns:minmax(0,1fr);align-content:start;background:var(--bg)}
@@ -218,6 +286,9 @@ td small{color:var(--grijs);display:block}
   .zoek{max-width:none;flex:1}
   .balk > div:last-child{width:100%}
   .periode,.periode-knop{width:100%}
+  .kop-rechts{width:100%}.kop-rechts .knop{flex:1}
+  .popup-achter{padding:0;align-items:flex-end}.popup,.popup.breed,.popup.frame{max-width:none;border-radius:16px 16px 0 0;max-height:92vh}.popup.frame{height:92vh}
+  .formulier,.gegevens{grid-template-columns:1fr}
   .periode-paneel{left:0;right:auto;width:100%}
   .snel{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
@@ -263,6 +334,8 @@ td small{color:var(--grijs);display:block}
 const SUPABASE_URL = 'https://hlnkymabriainhargqro.supabase.co';
 const SUPABASE_KEY = 'sb_publishable_IPQKIHe8C3xtzSvyfVjuiA_xQF4AYV0';
 const VRAAG_URL = 'https://n8n-8cnj.srv2224455.hstgr.cloud/webhook/demo-keuken-vraag';
+const AFSPRAAK_URL = 'https://n8n-8cnj.srv2224455.hstgr.cloud/webhook/demo-keuken-afspraak';
+const REACTIE_URL = 'https://n8n-8cnj.srv2224455.hstgr.cloud/webhook/demo-keuken-reviewreactie';
 const BEDRIJF = { naam: 'Keukenatelier', tweede: 'NOORD' };
 const BEELDMERK = '<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1C2621"/><g fill="none" stroke="#C99A5E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M32 11v7M21 26l5-8h12l5 8z"/><path d="M13 33h38"/><rect x="16" y="37" width="14" height="15" rx="1.5"/><rect x="34" y="37" width="14" height="15" rx="1.5"/><path d="M26 41v4M38 41v4"/></g></svg>';
 
@@ -317,7 +390,10 @@ const IC = {
   cadeau: pad('<rect x="3" y="8" width="18" height="5" rx="1"/><path d="M5 13v8h14v-8M12 8v13M12 8S10.5 3 8 3.5 7 8 12 8zM12 8s1.5-5 4-4.5S17 8 12 8z"/>'),
   terug: pad('<path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/>'),
   doel: pad('<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>'),
-  verstuurd: pad('<path d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/>')
+  verstuurd: pad('<path d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/>'),
+  kruis: pad('<path d="M6 6l12 12M18 6L6 18"/>'),
+  mail: pad('<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>'),
+  kopie: pad('<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/>')
 };
 const GROEP_IC = { Aanvragen: 'aanvragen', Offertes: 'offertes', Levering: 'projecten', Klanten: 'klanten', Service: 'service', Terugwinnen: 'terug' };
 
@@ -374,7 +450,7 @@ function laadPeriode() {
   return s.find(x => o && x.sleutel === o.sleutel) || s.find(x => x.sleutel === 'maand');
 }
 let periode = laadPeriode();
-const kortDatum = (s, metJaar) => new Date(s + 'T12:00:00').toLocaleDateString('nl-NL', metJaar ? { day: 'numeric', month: 'short', year: 'numeric' } : { day: 'numeric', month: 'short' });
+const kortDatum = (s, metJaar) => new Date(String(s).slice(0, 10) + 'T12:00:00').toLocaleDateString('nl-NL', metJaar ? { day: 'numeric', month: 'short', year: 'numeric' } : { day: 'numeric', month: 'short' });
 function periodeTekst(p) {
   const zelfdeJaar = p.van.slice(0, 4) === p.tot.slice(0, 4);
   return p.van === p.tot ? kortDatum(p.van, true) : kortDatum(p.van, !zelfdeJaar) + ' t/m ' + kortDatum(p.tot, true);
@@ -419,38 +495,98 @@ function ga(id) {
   const f = { overzicht: pOverzicht, acties: pActies, aanvragen: pAanvragen, offertes: pOffertes, projecten: pProjecten, klanten: pKlanten, humanaise: pHumanaise, vraag: pVraag }[id];
   Promise.resolve(f()).catch(e => { console.error(e); $('#hoofd').innerHTML = kop('Er ging iets mis', 'Vernieuw de pagina. Blijft het misgaan, log dan opnieuw in.'); });
 }
-const kop = (titel, sub, metPeriode) => `<div class="kop"><div><h1>${titel}</h1>${sub ? `<p>${sub}</p>` : ''}</div>${metPeriode ? periodeKiezer() : ''}</div>`;
+const kop = (titel, sub, rechts) => `<div class="kop"><div><h1>${titel}</h1>${sub ? `<p>${sub}</p>` : ''}</div>${rechts === true ? periodeKiezer() : (rechts || '')}</div>`;
 const laden = () => { $('#hoofd').innerHTML = '<div class="laden">Laden...</div>'; };
-const tegel = ({ ic, kleur, label, waarde, sub, spark, uitgelicht, klein }) =>
+// tel: { n: getal, fmt: 'euro' | 'getal' | 'uur' } laat het getal oplopen als de pagina opent
+const tegel = ({ ic, kleur, label, waarde, sub, spark, uitgelicht, klein, tel }) =>
   `<div class="kaart kpi${uitgelicht ? ' uitgelicht' : ''}${klein ? ' klein' : ''}"><div class="kpi-kop"><span class="ikoon ik-${kleur || 'koper'}">${IC[ic]}</span>${label}</div>
-   <div class="waarde">${waarde}</div>${sub ? `<div class="sub">${sub}</div>` : ''}${spark || ''}</div>`;
+   <div class="waarde"${tel ? ` data-tel="${Number(tel.n) || 0}" data-fmt="${tel.fmt || 'getal'}"` : ''}>${waarde}</div>${sub ? `<div class="sub">${sub}</div>` : ''}${spark || ''}</div>`;
+const FMT = { euro: (n) => euro(n), getal: (n) => getal(Math.round(n)), uur: (n) => komma(n) + ' uur', pct: (n) => Math.round(n) + '%' };
+function telOp() {
+  const stil = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('[data-tel]').forEach(el => {
+    const doel = Number(el.dataset.tel), f = FMT[el.dataset.fmt] || FMT.getal;
+    if (stil || !doel) { el.textContent = f(doel); return; }
+    const t0 = performance.now(), duur = 800;
+    const stap = (t) => { const p = Math.min(1, (t - t0) / duur); const e = 1 - Math.pow(1 - p, 3); el.textContent = f(el.dataset.fmt === 'uur' ? Math.round(doel * e * 10) / 10 : doel * e); if (p < 1) requestAnimationFrame(stap); };
+    requestAnimationFrame(stap);
+  });
+}
+
+// ---- Popup ----
+function openPopup({ titel, html, iframe, breed, opSluiten }) {
+  sluitPopup(true);
+  const a = document.createElement('div'); a.className = 'popup-achter'; a.id = 'popup';
+  a.innerHTML = `<div class="popup${breed || iframe ? ' breed' : ''}${iframe ? ' frame' : ''}" role="dialog" aria-modal="true" aria-label="${esc(titel)}">
+    <div class="popup-kop"><h2>${esc(titel)}</h2><button type="button" class="popup-sluit" aria-label="Sluiten">${IC.kruis}</button></div>
+    <div class="popup-inhoud">${iframe ? `<iframe src="${esc(iframe)}" title="${esc(titel)}"></iframe>` : html}</div></div>`;
+  a._opSluiten = opSluiten;
+  a.addEventListener('click', (e) => { if (e.target === a) sluitPopup(); });
+  a.querySelector('.popup-sluit').addEventListener('click', () => sluitPopup());
+  document.body.appendChild(a); document.body.classList.add('geen-scroll');
+  const eerste = a.querySelector('textarea, input:not([type=hidden]), select'); if (eerste && !iframe) setTimeout(() => eerste.focus(), 50);
+  return a;
+}
+function sluitPopup(stil) {
+  const a = $('#popup'); if (!a) return;
+  const f = a._opSluiten; a.remove(); document.body.classList.remove('geen-scroll');
+  if (!stil && f) f();
+}
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') sluitPopup(); });
+// Pagina's van n8n (reden kiezen, vertraging doorgeven) openen in een popup in plaats van een nieuw tabblad
+document.addEventListener('click', (e) => {
+  const k = e.target.closest('[data-frame]'); if (!k) return;
+  e.preventDefault();
+  openPopup({ titel: k.dataset.titel || 'Openen', iframe: k.dataset.frame, opSluiten: () => { herlaadTaken().then(() => ga(huidige)); } });
+});
+const frameKnop = (url, tekst, ic) => `<button type="button" class="knop knop-rand" data-frame="${esc(url)}" data-titel="${esc(tekst)}">${IC[ic || 'link']}${esc(tekst)}</button>`;
+async function herlaadTaken() { taken = await rpc('dashboard_taken').catch(() => taken); bouwNav(); }
+async function n8nPost(url, body) {
+  const { data } = await sb.auth.getSession();
+  const r = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + (data.session ? data.session.access_token : '') }, body: JSON.stringify(body) });
+  return r.json();
+}
+
+// ---- Uitleg bij aanwijzen (grafieken) ----
+const tip = document.createElement('div'); tip.className = 'tip verborgen'; document.body.appendChild(tip);
+function toonTip(el, x, y) {
+  tip.innerHTML = el.dataset.tip; tip.classList.remove('verborgen');
+  const b = tip.offsetWidth, h = tip.offsetHeight;
+  tip.style.left = Math.max(8, Math.min(window.innerWidth - b - 8, x - b / 2)) + 'px';
+  tip.style.top = Math.max(8, y - h - 14) + 'px';
+}
+document.addEventListener('mousemove', (e) => { const el = e.target.closest && e.target.closest('[data-tip]'); if (el) toonTip(el, e.clientX, e.clientY); else tip.classList.add('verborgen'); });
+document.addEventListener('touchstart', (e) => { const el = e.target.closest && e.target.closest('[data-tip]'); if (el) { const t = e.touches[0]; toonTip(el, t.clientX, t.clientY); } else tip.classList.add('verborgen'); }, { passive: true });
+window.addEventListener('scroll', () => tip.classList.add('verborgen'), { passive: true });
 
 // ---- Kleine grafieken ----
-function lijntje(waarden, kleur) {
+function lijntje(waarden, kleur, namen, fmt) {
   if (!waarden.length || waarden.every(v => !v)) return '<svg class="spark" viewBox="0 0 100 30"></svg>';
   const max = Math.max(...waarden) || 1, n = waarden.length;
   const pts = waarden.map((v, i) => [n === 1 ? 50 : i / (n - 1) * 100, 27 - v / max * 24]);
   const lijn = pts.map((p, i) => (i ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' ');
-  return `<svg class="spark" viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true"><path d="${lijn} L100 30 L0 30 Z" fill="${kleur}" opacity=".12"/><path d="${lijn}" fill="none" stroke="${kleur}" stroke-width="1.8" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>`;
+  const w = 100 / n;
+  const vakken = namen ? waarden.map((v, i) => `<rect x="${(pts[i][0] - w / 2).toFixed(1)}" y="0" width="${w.toFixed(1)}" height="30" fill="transparent" data-tip="<b>${esc(namen[i])}</b><br>${esc((fmt || FMT.getal)(v))}"/>`).join('') : '';
+  return `<svg class="spark" viewBox="0 0 100 30" preserveAspectRatio="none"><path d="${lijn} L100 30 L0 30 Z" fill="${kleur}" opacity=".12"/><path d="${lijn}" fill="none" stroke="${kleur}" stroke-width="1.8" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>${vakken}</svg>`;
 }
 function ring(pct, kleur) {
   const r = 30, o = 2 * Math.PI * r, v = Math.max(0, Math.min(100, pct || 0));
-  return `<svg class="ring" viewBox="0 0 74 74" aria-hidden="true"><circle cx="37" cy="37" r="${r}" fill="none" stroke="#F1EEE8" stroke-width="9"/><circle cx="37" cy="37" r="${r}" fill="none" stroke="${kleur}" stroke-width="9" stroke-linecap="round" stroke-dasharray="${o * v / 100} ${o}" transform="rotate(-90 37 37)"/><text x="37" y="42" text-anchor="middle" font-size="15" font-weight="700" fill="#1C2621">${pct == null ? '–' : Math.round(v) + '%'}</text></svg>`;
+  return `<svg class="ring" viewBox="0 0 74 74" aria-hidden="true"><circle cx="37" cy="37" r="${r}" fill="none" stroke="#F1EEE8" stroke-width="9"/><circle class="ring-vul" cx="37" cy="37" r="${r}" fill="none" stroke="${kleur}" stroke-width="9" stroke-linecap="round" stroke-dasharray="${o * v / 100} ${o}" transform="rotate(-90 37 37)"/><text x="37" y="42" text-anchor="middle" font-size="15" font-weight="700" fill="#1C2621">${pct == null ? '–' : Math.round(v) + '%'}</text></svg>`;
 }
 function balken(rijen, eenheid, kleur) {
   if (!rijen.length) return '<div class="leeg">Nog geen gegevens in deze periode.</div>';
   const max = Math.max(...rijen.map(r => r[1])) || 1;
-  return `<div class="balk-lijst">${rijen.map(([n, w, t]) => `<div class="balk-rij"><span title="${esc(n)}">${esc(n)}</span><div class="balk-spoor"><div class="balk-vul" style="width:${Math.max(3, w / max * 100)}%;${kleur ? 'background:' + kleur : ''}"></div></div><b>${t != null ? t : getal(w) + (eenheid || '')}</b></div>`).join('')}</div>`;
+  return `<div class="balk-lijst">${rijen.map(([n, w, t]) => `<div class="balk-rij" data-tip="<b>${esc(n)}</b><br>${esc(t != null ? t : getal(w) + (eenheid || ''))}"><span>${esc(n)}</span><div class="balk-spoor"><div class="balk-vul" style="--b:${Math.max(3, w / max * 100)}%;${kleur ? 'background:' + kleur : ''}"></div></div><b>${t != null ? t : getal(w) + (eenheid || '')}</b></div>`).join('')}</div>`;
 }
 function bucketNaam(start, stap, kort) {
   const d = new Date(start + 'T12:00:00');
-  if (stap === 'day') return kort ? String(d.getDate()) : d.toLocaleDateString('nl-NL', { weekday: 'short', day: 'numeric', month: 'short' });
-  if (stap === 'week') return kort ? d.toLocaleDateString('nl-NL', { day: 'numeric', month: 'short' }).replace('.', '') : 'week van ' + d.toLocaleDateString('nl-NL', { day: 'numeric', month: 'long' });
+  if (stap === 'day') return kort ? String(d.getDate()) : d.toLocaleDateString('nl-NL', { weekday: 'long', day: 'numeric', month: 'long' });
+  if (stap === 'week') return kort ? d.toLocaleDateString('nl-NL', { day: 'numeric', month: 'short' }).replace('.', '') : 'Week van ' + d.toLocaleDateString('nl-NL', { day: 'numeric', month: 'long' });
   return kort ? d.toLocaleDateString('nl-NL', { month: 'short' }).replace('.', '') : d.toLocaleDateString('nl-NL', { month: 'long', year: 'numeric' });
 }
 function grafiek(reeks, stap) {
   const W = 640, H = 280, L = 48, B = 28, T = 12;
-  const max = Math.max(...reeks.map(m => m.omzet), 1);
+  const max = Math.max(...reeks.map(m => Number(m.omzet)), 1);
   const exp = Math.pow(10, Math.floor(Math.log10(max)));
   const stapY = exp * (max / exp > 5 ? 2 : max / exp > 2 ? 1 : 0.5);
   const top = Math.ceil(max / stapY) * stapY;
@@ -462,8 +598,11 @@ function grafiek(reeks, stap) {
   reeks.forEach((m, i) => {
     const x = L + i * bw + bw * 0.18, w = Math.max(bw * 0.64, 2);
     const naam = bucketNaam(m.start, stap);
-    if (m.omzet > 0) s += `<rect x="${x}" y="${y(m.omzet)}" width="${w}" height="${y(0) - y(m.omzet)}" rx="3" fill="#E3CFB4"><title>${naam}: ${euro(m.omzet)}</title></rect>`;
-    if (m.humanaise > 0) s += `<rect x="${x}" y="${y(m.humanaise)}" width="${w}" height="${y(0) - y(m.humanaise)}" rx="3" fill="#B07A3B"><title>${naam}, via Humanaise: ${euro(m.humanaise)}</title></rect>`;
+    const uitleg = `<b>${esc(naam)}</b><br>Omzet ${euro(m.omzet)}${Number(m.humanaise) > 0 ? `<br><span class="tip-koper">Via Humanaise ${euro(m.humanaise)}</span>` : ''}<br><span class="tip-grijs">Marge ${euro(m.marge)}</span>`;
+    s += `<g class="staaf" data-tip="${esc(uitleg)}"><rect x="${L + i * bw}" y="${T}" width="${bw}" height="${H - T - B}" fill="transparent"/>`;
+    if (m.omzet > 0) s += `<rect class="staaf-omzet" x="${x}" y="${y(m.omzet)}" width="${w}" height="${y(0) - y(m.omzet)}" rx="3" fill="#E3CFB4" style="animation-delay:${Math.min(i * 25, 600)}ms"/>`;
+    if (m.humanaise > 0) s += `<rect class="staaf-omzet" x="${x}" y="${y(m.humanaise)}" width="${w}" height="${y(0) - y(m.humanaise)}" rx="3" fill="#B07A3B" style="animation-delay:${Math.min(i * 25, 600)}ms"/>`;
+    s += '</g>';
     if (i % elke === 0) s += `<text x="${x + w / 2}" y="${H - 8}" text-anchor="middle" font-size="11" fill="#9AA19D">${esc(bucketNaam(m.start, stap, true))}</text>`;
   });
   return s + '</svg>';
@@ -474,18 +613,19 @@ async function pOverzicht() {
   laden();
   const o = await rpc('dashboard_overzicht', pp());
   const k = o.kpi, r = o.reeks;
+  const namen = r.map(x => bucketNaam(x.start, o.stap));
   const uur = new Date().getHours();
   const groet = uur < 12 ? 'Goedemorgen' : uur < 18 ? 'Goedemiddag' : 'Goedenavond';
   const margePct = k.omzet ? Math.round(k.marge / k.omzet * 100) : 0;
   const tijdU = k.tijd_min / 60;
   const top = taken.slice(0, 5);
   const tel = [1, 2, 3].map(p => taken.filter(t => t.prio === p).length);
-  $('#hoofd').innerHTML = kop(`${groet}, ${esc(ik.naam)}`, 'Zo staat het ervoor.', true)
+  $('#hoofd').innerHTML = kop(`${groet}, ${esc(ik.naam)}`, 'Zo staat het ervoor. Ga met je muis over een grafiek voor de bedragen.', true)
     + `<div class="raster r4">
-        ${tegel({ ic: 'euro', label: 'Omzet', waarde: euro(k.omzet), sub: `${k.opdrachten} ${k.opdrachten === 1 ? 'opdracht' : 'opdrachten'} binnen`, spark: lijntje(r.map(x => Number(x.omzet)), '#B07A3B') })}
-        ${tegel({ ic: 'marge', kleur: 'groen', label: 'Brutomarge', waarde: euro(k.marge), sub: `${margePct}% van de omzet`, spark: lijntje(r.map(x => Number(x.marge)), '#2E7D4F') })}
-        ${tegel({ ic: 'cadeau', label: 'Extra omzet via Humanaise', waarde: euro(k.via_humanaise), sub: `${k.via_humanaise_aantal} via aanbeveling of teruggewonnen`, spark: lijntje(r.map(x => Number(x.humanaise)), '#C99A5E'), uitgelicht: true })}
-        ${tegel({ ic: 'klok', kleur: 'grijs', label: 'Tijd bespaard', waarde: komma(tijdU) + ' uur', sub: `${euro(tijdU * k.uurtarief)} aan loonkosten`, spark: lijntje(r.map(x => Number(x.tijd_min)), '#66706B') })}
+        ${tegel({ ic: 'euro', label: 'Omzet', waarde: euro(k.omzet), tel: { n: k.omzet, fmt: 'euro' }, sub: `${k.opdrachten} ${k.opdrachten === 1 ? 'opdracht' : 'opdrachten'} binnen`, spark: lijntje(r.map(x => Number(x.omzet)), '#B07A3B', namen, euro) })}
+        ${tegel({ ic: 'marge', kleur: 'groen', label: 'Brutomarge', waarde: euro(k.marge), tel: { n: k.marge, fmt: 'euro' }, sub: `${margePct}% van de omzet`, spark: lijntje(r.map(x => Number(x.marge)), '#2E7D4F', namen, euro) })}
+        ${tegel({ ic: 'cadeau', label: 'Extra omzet via Humanaise', waarde: euro(k.via_humanaise), tel: { n: k.via_humanaise, fmt: 'euro' }, sub: `${k.via_humanaise_aantal} via aanbeveling of teruggewonnen`, spark: lijntje(r.map(x => Number(x.humanaise)), '#C99A5E', namen, euro), uitgelicht: true })}
+        ${tegel({ ic: 'klok', kleur: 'grijs', label: 'Tijd bespaard', waarde: komma(tijdU) + ' uur', tel: { n: Math.round(tijdU * 10) / 10, fmt: 'uur' }, sub: `${euro(tijdU * k.uurtarief)} aan loonkosten`, spark: lijntje(r.map(x => Number(x.tijd_min) / 60), '#66706B', namen, (v) => komma(v) + ' uur') })}
       </div>
       <div class="raster r2 mt">
         <div class="kaart"><h2>Omzet over tijd</h2><p class="uitleg-kort">Per ${({ day: 'dag', week: 'week', month: 'maand' })[o.stap]}. Het koperen deel kwam binnen dankzij Humanaise.</p>${grafiek(r, o.stap)}
@@ -494,38 +634,53 @@ async function pOverzicht() {
           <div class="telling"><span class="tel p1"><i></i>${tel[0]} nu</span><span class="tel p2"><i></i>${tel[1]} binnenkort</span><span class="tel p3"><i></i>${tel[2]} als je tijd hebt</span></div>
           ${top.length ? top.map(t => taakRij(t, true)).join('') : `<div class="leeg">${IC.vink}Niets meer te doen. Mooi werk.</div>`}</div>
       </div>`;
-  koppelPeriode(); koppelTaakKnoppen();
+  koppelPeriode(); koppelTaakKnoppen(); telOp();
 }
 
 // ---- Acties ----
 function taakRij(t, kort) {
   const tel = t.telefoon ? `<a class="knop knop-rand" href="tel:${esc(String(t.telefoon).replace(/[^0-9+]/g, ''))}">${IC.bel}Bellen</a>` : '';
-  const link = t.link ? `<a class="knop knop-rand" href="${esc(t.link)}" target="_blank" rel="noopener">${IC.link}${esc(t.link_tekst || 'Openen')}</a>` : '';
+  const link = t.link ? frameKnop(t.link, t.link_tekst || 'Openen') : '';
   const kleur = t.prio === 1 ? 'rood' : t.prio === 2 ? 'oranje' : 'grijs';
   return `<div class="taak" data-sleutel="${esc(t.sleutel)}"><span class="ikoon ik-${kleur}" title="${t.prio === 1 ? 'Nu doen' : t.prio === 2 ? 'Binnenkort' : 'Als je tijd hebt'}">${IC[GROEP_IC[t.groep] || 'acties']}</span>
     <div class="taak-tekst"><b>${esc(t.titel)}</b>${kort ? '' : `<span>${esc(t.detail)}</span>`}<em>${esc(t.groep)}${t.wanneer ? ' · ' + geleden(t.wanneer) : ''}</em></div>
     <div class="taak-knoppen">${kort ? '' : tel + link}<button type="button" class="knop knop-klaar" data-klaar="${esc(t.sleutel)}" title="Afvinken">${IC.vink}${esc(t.knop || 'Gedaan')}</button></div></div>`;
 }
 function koppelTaakKnoppen() {
-  document.querySelectorAll('[data-klaar]').forEach(b => b.addEventListener('click', async () => {
-    b.disabled = true;
-    try {
-      await rpc('taak_afhandelen', { sleutel: b.dataset.klaar });
-      taken = taken.filter(t => t.sleutel !== b.dataset.klaar);
-      const rij = b.closest('.taak'); rij.style.transition = 'opacity .25s'; rij.style.opacity = '0';
-      setTimeout(() => { bouwNav(); if (huidige === 'acties') pActies(true); else if (huidige === 'overzicht') pOverzicht(); }, 260);
-      melding('Afgevinkt');
-    } catch (e) { b.disabled = false; melding('Dat lukte niet, probeer het opnieuw'); }
+  document.querySelectorAll('[data-klaar]').forEach(b => b.addEventListener('click', () => {
+    const t = taken.find(x => x.sleutel === b.dataset.klaar); if (!t) return;
+    const p = openPopup({ titel: 'Afvinken', html: `<p class="popup-onder"><b>${esc(t.titel)}</b>${t.detail ? `<br><span>${esc(t.detail)}</span>` : ''}</p>
+      <label class="veld-label" for="notitie">Wat is er afgesproken of gedaan?</label>
+      <textarea class="veld" id="notitie" rows="4" placeholder="Bijvoorbeeld: gebeld, afspraak zaterdag 10.00 in de showroom, budget rond 20.000"></textarea>
+      <p class="veld-hulp">Dit komt ook bij de klant te staan, zodat iedereen later kan teruglezen wat er is afgesproken.</p>
+      <p id="notitie-fout" class="fout verborgen"></p>
+      <div class="popup-knoppen"><button type="button" class="knop knop-rand" id="annuleer">Annuleren</button><button type="button" class="knop knop-hoofd" id="opslaan">${IC.vink}${esc(t.knop || 'Gedaan')} en opslaan</button></div>` });
+    p.querySelector('#annuleer').addEventListener('click', () => sluitPopup(true));
+    p.querySelector('#opslaan').addEventListener('click', async (e) => {
+      const notitie = p.querySelector('#notitie').value.trim(), fout = p.querySelector('#notitie-fout');
+      if (notitie.length < 3) { fout.textContent = 'Schrijf kort op wat er is afgesproken.'; fout.classList.remove('verborgen'); return; }
+      e.currentTarget.disabled = true;
+      try {
+        const r = await rpc('taak_afhandelen', { sleutel: t.sleutel, notitie, titel: t.titel, groep: t.groep });
+        if (!r || !r.ok) throw new Error((r && r.fout) || 'Dat lukte niet');
+        taken = taken.filter(x => x.sleutel !== t.sleutel);
+        sluitPopup(true); bouwNav(); melding('Afgevinkt en opgeslagen');
+        if (huidige === 'acties') pActies(true); else if (huidige === 'overzicht') pOverzicht();
+      } catch (err) { e.currentTarget.disabled = false; fout.textContent = err.message || 'Dat lukte niet, probeer het opnieuw.'; fout.classList.remove('verborgen'); }
+    });
   }));
 }
+let actiesTab = 'open';
 async function pActies(geenHerlaad) {
+  if (actiesTab === 'klaar') return pAfgevinkt();
   if (!geenHerlaad) { laden(); taken = await rpc('dashboard_taken'); bouwNav(); }
   const groepen = ['Alles', ...new Set(taken.map(t => t.groep))];
   if (!groepen.includes(takenFilter)) takenFilter = 'Alles';
   const lijst = taken.filter(t => (takenFilter === 'Alles' || t.groep === takenFilter) && (!prioFilter || t.prio === prioFilter));
   const tel = [1, 2, 3].map(p => taken.filter(t => t.prio === p).length);
   const prioTegel = (p, o) => `<button type="button" class="tegel-knop${prioFilter === p ? ' gekozen' : ''}" data-prio="${p}">${tegel(o)}</button>`;
-  $('#hoofd').innerHTML = kop('Acties', 'Alles wat het systeem voor jou heeft klaargezet. Klik op een vak om te filteren, vink af als het gedaan is.')
+  $('#hoofd').innerHTML = kop('Acties', 'Alles wat het systeem voor jou heeft klaargezet. Klik op een vak om te filteren. Bij afvinken schrijf je kort op wat er is afgesproken.', afspraakKnop())
+    + actieTabs()
     + `<div class="raster r3 prio-rij" style="margin-bottom:14px">
         ${prioTegel(1, { ic: 'waarschuwing', kleur: 'rood', label: 'Nu doen', waarde: tel[0], sub: 'Bellen en reageren, liefst vandaag', klein: true })}
         ${prioTegel(2, { ic: 'kalender', kleur: 'oranje', label: 'Binnenkort', waarde: tel[1], sub: 'Deze week regelen', klein: true })}
@@ -533,13 +688,106 @@ async function pActies(geenHerlaad) {
       </div>
       <div class="chips">${groepen.map(g => `<button type="button" class="chip ${g === takenFilter ? 'actief' : ''}" data-g="${esc(g)}">${g === 'Alles' ? '' : IC[GROEP_IC[g] || 'acties']}${esc(g)} <small>${g === 'Alles' ? taken.length : taken.filter(t => t.groep === g).length}</small></button>`).join('')}</div>
       <div class="kaart">${lijst.length ? lijst.map(t => taakRij(t, false)).join('') : `<div class="leeg">${IC.vink}Niets meer te doen in deze groep.</div>`}</div>`;
-  document.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => { takenFilter = c.dataset.g; pActies(true); }));
+  document.querySelectorAll('.chip[data-g]').forEach(c => c.addEventListener('click', () => { takenFilter = c.dataset.g; pActies(true); }));
   document.querySelectorAll('[data-prio]').forEach(c => c.addEventListener('click', () => { const p = Number(c.dataset.prio); prioFilter = prioFilter === p ? 0 : p; pActies(true); }));
-  koppelTaakKnoppen();
+  koppelActieTabs(); koppelTaakKnoppen(); koppelAfspraakKnop();
+}
+const actieTabs = () => `<div class="tabs"><button type="button" data-tab="open" class="${actiesTab === 'open' ? 'actief' : ''}">${IC.acties}Open <small>${taken.length}</small></button><button type="button" data-tab="klaar" class="${actiesTab === 'klaar' ? 'actief' : ''}">${IC.vink}Afgevinkt en afspraken</button></div>`;
+function koppelActieTabs() { document.querySelectorAll('[data-tab]').forEach(b => b.addEventListener('click', () => { actiesTab = b.dataset.tab; pActies(); })); }
+async function pAfgevinkt() {
+  laden();
+  const r = await rpc('dashboard_afgevinkt', pp());
+  $('#hoofd').innerHTML = kop('Acties', 'Wat er is afgevinkt en wat er toen is afgesproken.', true)
+    + actieTabs()
+    + `<div class="kaart">${r.length ? r.map(t => `<div class="taak"><span class="ikoon ik-groen">${IC.vink}</span><div class="taak-tekst"><b>${esc(t.titel)}</b>
+        ${t.notitie ? `<div class="notitie">${esc(t.notitie)}</div>` : '<span>Geen notitie</span>'}
+        <em>${esc(t.door || '')} · ${new Date(t.op).toLocaleString('nl-NL', { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}${t.groep ? ' · ' + esc(t.groep) : ''}</em></div>
+        ${t.klant_id ? `<div class="taak-knoppen"><button type="button" class="knop knop-rand" data-klant="${t.klant_id}">${IC.klanten}${esc(t.klant || 'Klant')}</button></div>` : ''}</div>`).join('') : `<div class="leeg">Nog niets afgevinkt in ${pNaam()}.</div>`}</div>`;
+  koppelPeriode(); koppelActieTabs();
+}
+
+// ---- Klantkaart, aanvraag en afspraak ----
+document.addEventListener('click', (e) => {
+  const k = e.target.closest('[data-klant]'); if (k) { e.preventDefault(); toonKlant(k.dataset.klant); return; }
+  const a = e.target.closest('[data-aanvraag]'); if (a) { e.preventDefault(); toonAanvraag(a.dataset.aanvraag); }
+});
+const rij = (label, waarde) => waarde ? `<div class="gegeven"><span>${label}</span><div>${waarde}</div></div>` : '';
+const contactKnoppen = (k) => (k.telefoon ? `<a class="knop knop-rand" href="tel:${esc(String(k.telefoon).replace(/[^0-9+]/g, ''))}">${IC.bel}Bellen</a>` : '')
+  + (k.email && !/@example\./.test(k.email) ? `<a class="knop knop-rand" href="mailto:${esc(k.email)}">${IC.mail}Mailen</a>` : '');
+async function toonAanvraag(id) {
+  const p = openPopup({ titel: 'Aanvraag', html: '<div class="laden">Laden...</div>', breed: true });
+  const a = await rpc('dashboard_aanvraag', { id });
+  p.querySelector('.popup-inhoud').innerHTML = `<div class="popup-titel"><h3>${esc(a.naam)}</h3><span>${esc(a.woonplaats || '')} · ${datumLang(a.ontvangen_op)} ${new Date(a.ontvangen_op).toLocaleTimeString('nl-NL', { hour: '2-digit', minute: '2-digit' })}</span></div>
+    <div class="citaat"><small>De klant schreef</small>${esc(a.toelichting || a.samenvatting || 'Geen toelichting.')}</div>
+    <div class="gegevens">
+      ${rij('Wens', esc(GROEP[a.productgroep] || a.productgroep || ''))}
+      ${rij('Budget', esc(a.budget || ''))}
+      ${rij('Wanneer', esc(a.termijn || ''))}
+      ${rij('Haast', a.urgentie ? pil(a.urgentie, a.urgentie === 'hoog' ? 'fout' : a.urgentie === 'midden' ? 'let' : '') : '')}
+      ${rij('Status', pil(...(STATUS_A[a.status] || [a.status])))}
+      ${rij('Via', esc(a.via || ''))}
+      ${rij('Telefoon', esc(a.telefoon || ''))}
+      ${rij('E-mail', esc(a.email || ''))}
+    </div>
+    ${a.eerste_actie ? `<div class="tipblok"><b>Tip voor het gesprek</b>${esc(a.eerste_actie)}</div>` : ''}
+    <div class="popup-knoppen links">${contactKnoppen(a)}<button type="button" class="knop knop-rand" data-klant="${a.klant_id}">${IC.klanten}Klantkaart</button><button type="button" class="knop knop-hoofd" id="plan">${IC.kalender}Afspraak maken</button></div>`;
+  p.querySelector('#plan').addEventListener('click', () => afspraakPopup({ naam: a.naam, email: a.email, telefoon: a.telefoon, wat: a.productgroep, notitie: a.toelichting || '' }));
+}
+async function toonKlant(id) {
+  const p = openPopup({ titel: 'Klantkaart', html: '<div class="laden">Laden...</div>', breed: true });
+  const k = await rpc('dashboard_klant', { id });
+  if (!k.gevonden) { p.querySelector('.popup-inhoud').innerHTML = '<p>Deze klant is niet gevonden.</p>'; return; }
+  const blok = (titel, lijst) => lijst ? `<h4>${titel}</h4>${lijst}` : '';
+  p.querySelector('.popup-inhoud').innerHTML = `<div class="popup-titel"><h3>${esc(k.naam)}</h3><span>${esc(k.adres || '')}</span></div>
+    <div class="popup-knoppen links" style="margin:0 0 16px">${contactKnoppen(k)}<button type="button" class="knop knop-hoofd" id="plan">${IC.kalender}Afspraak maken</button></div>
+    <div class="gegevens">${rij('Telefoon', esc(k.telefoon || ''))}${rij('E-mail', esc(k.email || ''))}${rij('Eigen code', k.code ? pil(k.code, 'merk') : '')}${k.afgemeld ? rij('Mail', 'Wil geen mail meer') : ''}</div>
+    <h4>Afspraken en notities</h4>${k.notities.length ? k.notities.map(n => `<div class="notitie"><small>${new Date(n.op).toLocaleString('nl-NL', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' })}</small>${esc(n.tekst)}</div>`).join('') : '<p class="veld-hulp">Nog geen notities. Die komen hier vanzelf als iemand een actie afvinkt.</p>'}
+    ${blok('Offertes', k.offertes.length ? k.offertes.map(o => `<div class="mini-rij"><span><b>${esc(o.nr)}</b> ${esc(o.oms || '')}</span><span>${euro(o.bedrag)} ${pil(...(STATUS_O[o.status] || [o.status]))}</span></div>`).join('') : '')}
+    ${blok('Projecten', k.projecten.length ? k.projecten.map(o => `<div class="mini-rij"><span>${esc(o.oms)}</span><span>${pil(...(FASE[o.fase] || [o.fase]))} ${o.opgeleverd ? datum(o.opgeleverd) : o.montage ? 'montage ' + datum(o.montage) : ''}</span></div>`).join('') : '')}
+    ${blok('Aanvragen', k.aanvragen.length ? k.aanvragen.map(o => `<div class="mini-rij"><span>${datum(o.op)} · ${esc(GROEP[o.groep] || o.groep || '')}<small>${esc((o.tekst || '').slice(0, 140))}</small></span><span>${pil(...(STATUS_A[o.status] || [o.status]))}</span></div>`).join('') : '')}
+    ${blok('Beoordeling', k.reviews.length ? k.reviews.map(o => `<div class="mini-rij"><span>${esc(o.tekst || o.feedback || 'Geen tekst')}</span><span>${pil('★ ' + o.score, o.score >= 4 ? 'goed' : 'fout')}</span></div>`).join('') : '')}`;
+  p.querySelector('#plan').addEventListener('click', () => afspraakPopup({ naam: k.naam, email: k.email, telefoon: k.telefoon }));
+}
+const afspraakKnop = () => `<button type="button" class="knop knop-hoofd" id="afspraak-knop">${IC.kalender}Afspraak maken</button>`;
+function koppelAfspraakKnop() { const b = $('#afspraak-knop'); if (b) b.addEventListener('click', () => afspraakPopup({})); }
+function afspraakPopup(v) {
+  const morgen = new Date(); morgen.setDate(morgen.getDate() + 1); while ([0, 1].includes(morgen.getDay())) morgen.setDate(morgen.getDate() + 1);
+  const tijden = []; for (let m = 9 * 60 + 30; m <= 17 * 60; m += 30) tijden.push(String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0'));
+  const wat = v.wat === 'badkamer' ? 'badkamer' : v.wat === 'keuken_badkamer' ? 'keuken_badkamer' : 'keuken';
+  const p = openPopup({ titel: 'Showroomafspraak maken', breed: true, html: `<p class="veld-hulp" style="margin-top:0">De afspraak komt in de Google Agenda van de zaak. Showroom open: di t/m vr 9.30 tot 17.30, za 10.00 tot 16.00.</p>
+    <div class="formulier">
+      <div><label class="veld-label" for="a-naam">Naam klant</label><input class="veld" id="a-naam" value="${esc(v.naam || '')}"></div>
+      <div><label class="veld-label" for="a-email">E-mail klant</label><input class="veld" id="a-email" type="email" value="${esc(v.email || '')}"></div>
+      <div><label class="veld-label" for="a-tel">Telefoon</label><input class="veld" id="a-tel" value="${esc(v.telefoon || '')}"></div>
+      <div><label class="veld-label" for="a-wat">Waarover</label><select class="veld" id="a-wat"><option value="keuken"${wat === 'keuken' ? ' selected' : ''}>Keuken</option><option value="badkamer"${wat === 'badkamer' ? ' selected' : ''}>Badkamer</option><option value="keuken_badkamer"${wat === 'keuken_badkamer' ? ' selected' : ''}>Keuken en badkamer</option></select></div>
+      <div><label class="veld-label" for="a-datum">Datum</label><input class="veld" id="a-datum" type="date" min="${iso(new Date())}" value="${iso(morgen)}"></div>
+      <div class="twee"><div><label class="veld-label" for="a-tijd">Tijd</label><select class="veld" id="a-tijd">${tijden.map(t => `<option${t === '10:00' ? ' selected' : ''}>${t}</option>`).join('')}</select></div>
+        <div><label class="veld-label" for="a-duur">Duur</label><select class="veld" id="a-duur"><option value="30">30 min</option><option value="60" selected>1 uur</option><option value="90">1,5 uur</option><option value="120">2 uur</option></select></div></div>
+    </div>
+    <label class="veld-label" for="a-notitie">Wat wil de klant bespreken? (de klant ziet dit ook)</label>
+    <textarea class="veld" id="a-notitie" rows="3">${esc(v.notitie || '')}</textarea>
+    <label class="vinkje"><input type="checkbox" id="a-uit" checked> Stuur de klant een uitnodiging per mail</label>
+    <p id="a-fout" class="fout verborgen"></p>
+    <div class="popup-knoppen"><button type="button" class="knop knop-rand" id="annuleer">Annuleren</button><button type="button" class="knop knop-hoofd" id="a-ok">${IC.kalender}Afspraak in de agenda zetten</button></div>` });
+  p.querySelector('#annuleer').addEventListener('click', () => sluitPopup(true));
+  p.querySelector('#a-ok').addEventListener('click', async (e) => {
+    const knop = e.currentTarget, fout = p.querySelector('#a-fout');
+    const body = { naam: p.querySelector('#a-naam').value.trim(), email: p.querySelector('#a-email').value.trim(), telefoon: p.querySelector('#a-tel').value.trim(),
+      wat: p.querySelector('#a-wat').value, datum: p.querySelector('#a-datum').value, tijd: p.querySelector('#a-tijd').value, duur: Number(p.querySelector('#a-duur').value),
+      notitie: p.querySelector('#a-notitie').value.trim(), uitnodigen: p.querySelector('#a-uit').checked };
+    if (!body.naam || !body.email || !body.datum) { fout.textContent = 'Vul naam, e-mail en datum in.'; fout.classList.remove('verborgen'); return; }
+    knop.disabled = true; knop.textContent = 'Bezig...'; fout.classList.add('verborgen');
+    try {
+      const r = await n8nPost(AFSPRAAK_URL, body);
+      if (!r.ok) throw new Error(r.fout || 'Dat lukte niet.');
+      p.querySelector('.popup-inhoud').innerHTML = `<div class="gelukt">${IC.vink}<h3>Staat in de agenda</h3><p>${esc(r.bericht)}</p><p class="veld-hulp">Binnen een minuut zet het systeem de plannen van de klant in de afspraak en komt er een melding in Slack.</p><button type="button" class="knop knop-hoofd" id="klaar">Sluiten</button></div>`;
+      p.querySelector('#klaar').addEventListener('click', () => sluitPopup(true));
+    } catch (err) { knop.disabled = false; knop.innerHTML = IC.kalender + 'Afspraak in de agenda zetten'; fout.textContent = err.message || 'Dat lukte niet.'; fout.classList.remove('verborgen'); }
+  });
 }
 
 // ---- Tabellen ----
-function tabelPagina({ titel, sub, rijen, filters, filterVeld, kolommen, zoekVelden, bovenaan }) {
+function tabelPagina({ titel, sub, rijen, filters, filterVeld, kolommen, zoekVelden, bovenaan, rechts }) {
   let filter = 'Alles', zoek = '';
   function teken() {
     const z = zoek.toLowerCase();
@@ -549,7 +797,7 @@ function tabelPagina({ titel, sub, rijen, filters, filterVeld, kolommen, zoekVel
       ${lijst.length ? lijst.map(r => `<tr>${kolommen.map(k => `<td class="${k.getal ? 'getal' : ''}">${k.cel(r)}</td>`).join('')}</tr>`).join('') : `<tr><td colspan="${kolommen.length}" class="leeg">Niets gevonden.</td></tr>`}</tbody></table>`;
     $('#aantal').textContent = lijst.length + ' van ' + rijen.length;
   }
-  $('#hoofd').innerHTML = kop(titel, sub, true) + (bovenaan || '')
+  $('#hoofd').innerHTML = kop(titel, sub, `<div class="kop-rechts">${rechts || ''}${periodeKiezer()}</div>`) + (bovenaan || '')
     + `<div class="kaart mt"><div class="balk"><div class="chips">${filters.map(f => `<button type="button" class="chip ${f === 'Alles' ? 'actief' : ''}" data-f="${esc(f)}">${esc(f)}</button>`).join('')}</div>
       <div style="display:flex;gap:10px;align-items:center"><span id="aantal" style="color:var(--grijs);font-size:12px;white-space:nowrap"></span><input class="veld zoek" id="zoek" placeholder="Zoek op naam of plaats"></div></div>
       <div class="tabel-wrap" id="tabel"></div></div>`;
@@ -557,11 +805,12 @@ function tabelPagina({ titel, sub, rijen, filters, filterVeld, kolommen, zoekVel
     filter = c.dataset.f; document.querySelectorAll('[data-f]').forEach(x => x.classList.toggle('actief', x === c)); teken();
   }));
   $('#zoek').addEventListener('input', (e) => { zoek = e.target.value; teken(); });
-  koppelPeriode();
-  teken();
+  koppelPeriode(); koppelAfspraakKnop();
+  teken(); telOp();
 }
 const pil = (tekst, soort) => `<span class="pil ${soort || ''}">${esc(tekst)}</span>`;
 const bel = (t) => t ? `<a class="knop knop-rand" href="tel:${esc(String(t).replace(/[^0-9+]/g, ''))}">${IC.bel}Bellen</a>` : '';
+const klantLink = (id, naam) => id ? `<button type="button" class="link-knop" data-klant="${id}">${esc(naam)}</button>` : `<b>${esc(naam)}</b>`;
 const STATUS_A = { nieuw: ['Nog bellen', 'fout'], in_behandeling: ['In behandeling', 'let'], afspraak_gepland: ['Afspraak', 'merk'], offerte_verstuurd: ['Offerte', 'merk'], gewonnen: ['Gewonnen', 'goed'], verloren: ['Verloren', ''], gesloten: ['Gesloten', ''] };
 const STATUS_O = { concept: ['Concept', ''], verstuurd: ['Open', 'let'], akkoord: ['Akkoord', 'goed'], afgewezen: ['Afgewezen', 'fout'], verlopen: ['Verlopen', ''] };
 const BRON = { nieuw: 'Zelf binnengekomen', aanbeveling: 'Aanbeveling', teruggewonnen: 'Teruggewonnen' };
@@ -575,21 +824,23 @@ async function pAanvragen() {
   const inP = r.filter(x => x.in_periode);
   const telStatus = (s) => inP.filter(x => s.includes(x.status)).length;
   const perGroep = Object.entries(inP.reduce((a, x) => { const g = GROEP[x.productgroep] || x.productgroep || 'Onbekend'; a[g] = (a[g] || 0) + 1; return a; }, {})).sort((a, b) => b[1] - a[1]);
+  const gewonnen = telStatus(['gewonnen']);
   tabelPagina({
-    titel: 'Aanvragen', sub: 'Elke aanvraag krijgt binnen een paar minuten een bevestiging met afspraaklink. Jij belt.',
+    titel: 'Aanvragen', sub: 'Elke aanvraag krijgt binnen een paar minuten een bevestiging met afspraaklink. Klik op een wens om het hele bericht te lezen.',
+    rechts: afspraakKnop(),
     bovenaan: `<div class="raster r4">
-        ${tegel({ ic: 'aanvragen', label: 'Binnengekomen', waarde: inP.length, sub: 'in ' + pNaam(), klein: true })}
-        ${tegel({ ic: 'bel', kleur: 'rood', label: 'Nog bellen', waarde: r.filter(x => x.status === 'nieuw').length, sub: 'staan nu open', klein: true })}
-        ${tegel({ ic: 'kalender', kleur: 'oranje', label: 'Afspraak of offerte', waarde: telStatus(['afspraak_gepland', 'offerte_verstuurd']), sub: 'van de aanvragen in ' + pNaam(), klein: true })}
-        ${tegel({ ic: 'vink', kleur: 'groen', label: 'Gewonnen', waarde: telStatus(['gewonnen']), sub: inP.length ? Math.round(telStatus(['gewonnen']) / inP.length * 100) + '% van de aanvragen' : '&nbsp;', klein: true })}
+        ${tegel({ ic: 'aanvragen', label: 'Binnengekomen', waarde: inP.length, tel: { n: inP.length }, sub: 'in ' + pNaam(), klein: true })}
+        ${tegel({ ic: 'bel', kleur: 'rood', label: 'Nog bellen', waarde: r.filter(x => x.status === 'nieuw').length, tel: { n: r.filter(x => x.status === 'nieuw').length }, sub: 'staan nu open', klein: true })}
+        ${tegel({ ic: 'kalender', kleur: 'oranje', label: 'Afspraak of offerte', waarde: telStatus(['afspraak_gepland', 'offerte_verstuurd']), tel: { n: telStatus(['afspraak_gepland', 'offerte_verstuurd']) }, sub: 'van de aanvragen in ' + pNaam(), klein: true })}
+        ${tegel({ ic: 'vink', kleur: 'groen', label: 'Gewonnen', waarde: gewonnen, tel: { n: gewonnen }, sub: inP.length ? Math.round(gewonnen / inP.length * 100) + '% van de aanvragen' : '&nbsp;', klein: true })}
       </div>
       <div class="kaart mt"><h2>Waar vragen klanten om</h2><p class="uitleg-kort">Aanvragen in ${pNaam()}, per soort.</p>${balken(perGroep)}</div>`,
     rijen: r, filters: ['Alles', 'Nog bellen', 'In behandeling', 'Afspraak', 'Offerte', 'Gewonnen', 'Verloren'], filterVeld: x => (STATUS_A[x.status] || [x.status])[0],
     zoekVelden: ['naam', 'woonplaats', 'samenvatting', 'productgroep'],
     kolommen: [
       { kop: 'Binnen', cel: x => `${datum(x.ontvangen_op)}<small>${new Date(x.ontvangen_op).toLocaleTimeString('nl-NL', { hour: '2-digit', minute: '2-digit' })}</small>` },
-      { kop: 'Klant', cel: x => `<b>${esc(x.naam)}</b><small>${esc(x.woonplaats || '')}${x.via ? ' · via ' + esc(x.via) : ''}</small>` },
-      { kop: 'Wens', cel: x => `${esc(GROEP[x.productgroep] || x.productgroep || '')}<small>${esc((x.samenvatting || '').slice(0, 110))}</small>` },
+      { kop: 'Klant', cel: x => `${klantLink(x.klant_id, x.naam)}<small>${esc(x.woonplaats || '')}${x.via ? ' · via ' + esc(x.via) : ''}</small>` },
+      { kop: 'Wens', cel: x => `<button type="button" class="wens" data-aanvraag="${x.id}"><b>${esc(GROEP[x.productgroep] || x.productgroep || 'Aanvraag')}</b><small>${esc((x.samenvatting || '').slice(0, 110))}${(x.samenvatting || '').length > 110 ? '...' : ''}</small><span class="lees">Lees alles</span></button>` },
       { kop: 'Haast', cel: x => x.urgentie ? pil(x.urgentie, x.urgentie === 'hoog' ? 'fout' : x.urgentie === 'midden' ? 'let' : '') : '' },
       { kop: 'Status', cel: x => pil(...(STATUS_A[x.status] || [x.status])) },
       { kop: '', cel: x => x.status === 'nieuw' ? bel(x.telefoon) : '' }
@@ -606,10 +857,10 @@ async function pOffertes() {
   tabelPagina({
     titel: 'Offertes', sub: 'Opvolgmails staan als concept klaar. Na twee weken krijg je een belmelding. Zegt iemand nee, kies dan met één klik de reden.',
     bovenaan: `<div class="raster r4">
-        ${tegel({ ic: 'verstuurd', label: 'Verstuurd', waarde: k.offertes_verstuurd, sub: euro(k.offerte_waarde) + ' aan offertes', klein: true })}
-        ${tegel({ ic: 'vink', kleur: 'groen', label: 'Akkoord', waarde: k.opdrachten, sub: euro(k.omzet) + ' omzet', klein: true })}
+        ${tegel({ ic: 'verstuurd', label: 'Verstuurd', waarde: k.offertes_verstuurd, tel: { n: k.offertes_verstuurd }, sub: euro(k.offerte_waarde) + ' aan offertes', klein: true })}
+        ${tegel({ ic: 'vink', kleur: 'groen', label: 'Akkoord', waarde: k.opdrachten, tel: { n: k.opdrachten }, sub: euro(k.omzet) + ' omzet', klein: true })}
         <div class="kaart kpi klein"><div class="kpi-kop"><span class="ikoon ik-koper">${IC.doel}</span>Kans op akkoord</div><div style="display:flex;align-items:center;gap:14px;margin-top:8px">${ring(k.conversie, '#B07A3B')}<div class="sub" style="margin:0">van de offertes waar een besluit over viel</div></div></div>
-        ${tegel({ ic: 'klok', kleur: 'oranje', label: 'Staan nu open', waarde: open.length, sub: euro(som(open, 'bedrag_excl')) + ' nog te winnen', klein: true })}
+        ${tegel({ ic: 'klok', kleur: 'oranje', label: 'Staan nu open', waarde: open.length, tel: { n: open.length }, sub: euro(som(open, 'bedrag_excl')) + ' nog te winnen', klein: true })}
       </div>
       <div class="raster r2g mt">
         <div class="kaart"><h2>Waarom klanten nee zeiden</h2><p class="uitleg-kort">Met deze redenen probeert het systeem klanten later terug te winnen.</p>${balken(o.verloren.map(v => [REDEN[v.reden] || v.reden, v.aantal]), '', '#B6463C')}</div>
@@ -619,12 +870,12 @@ async function pOffertes() {
     zoekVelden: ['naam', 'offertenummer', 'omschrijving', 'adviseur'],
     kolommen: [
       { kop: 'Offerte', cel: x => `<b>${esc(x.offertenummer)}</b><small>${datum(x.datum)} · ${esc((x.adviseur || '').split(' ')[0])}</small>` },
-      { kop: 'Klant', cel: x => `${esc(x.naam)}<small>${esc(x.omschrijving || '')}</small>` },
+      { kop: 'Klant', cel: x => `${klantLink(x.klant_id, x.naam)}<small>${esc(x.omschrijving || '')}</small>` },
       { kop: 'Bedrag excl.', getal: true, cel: x => euro(x.bedrag_excl) },
       { kop: 'Marge', getal: true, cel: x => `${euro(x.marge_eur)}<small>${x.marge_pct ? komma(x.marge_pct) + '%' : ''}</small>` },
       { kop: 'Status', cel: x => pil(...(STATUS_O[x.status] || [x.status])) + (x.status === 'verstuurd' && x.opvolg_stap ? `<small>opvolging ${x.opvolg_stap} van 3</small>` : '') + (x.reden ? `<small>${esc(REDEN[x.reden] || x.reden)}${x.terugkomen_op ? ' · terug op ' + datum(x.terugkomen_op) : ''}</small>` : '') + (x.wacht_op ? `<small>wacht op stukken</small>` : '') },
       { kop: 'Bron', cel: x => x.bron === 'nieuw' ? '<span style="color:var(--licht)">–</span>' : pil(BRON[x.bron], 'merk') },
-      { kop: '', cel: x => ['verstuurd', 'afgewezen', 'verlopen'].includes(x.status) ? `<a class="knop knop-rand" href="${esc(x.link)}" target="_blank" rel="noopener">${x.status === 'verstuurd' ? 'Zegt nee?' : 'Reden aanpassen'}</a>` : '' }
+      { kop: '', cel: x => ['verstuurd', 'afgewezen', 'verlopen'].includes(x.status) ? frameKnop(x.link, x.status === 'verstuurd' ? 'Zegt nee?' : 'Reden aanpassen') : '' }
     ]
   });
 }
@@ -637,49 +888,83 @@ async function pProjecten() {
   tabelPagina({
     titel: 'Projecten en levering', sub: 'Leveranciersmails worden elk kwartier gelezen. De dag voor de montage krijgt de klant vanzelf een bevestiging.',
     bovenaan: `<div class="raster r4">
-        ${tegel({ ic: 'projecten', label: 'Lopend', waarde: lopend.length, sub: 'besteld of in montage', klein: true })}
-        ${tegel({ ic: 'waarschuwing', kleur: 'rood', label: 'Vertraagd', waarde: lopend.filter(x => x.vertraagd).length, sub: 'klant is op de hoogte', klein: true })}
-        ${tegel({ ic: 'kalender', kleur: 'oranje', label: 'Montage komende 7 dagen', waarde: binnenkort.length, sub: binnenkort.slice(0, 2).map(x => esc(x.naam.split(' ')[0]) + ' ' + datum(x.montage_datum)).join(', ') || 'geen', klein: true })}
-        ${tegel({ ic: 'vink', kleur: 'groen', label: 'Opgeleverd', waarde: r.length - lopend.length, sub: 'in ' + pNaam(), klein: true })}
+        ${tegel({ ic: 'projecten', label: 'Lopend', waarde: lopend.length, tel: { n: lopend.length }, sub: 'besteld of in montage', klein: true })}
+        ${tegel({ ic: 'waarschuwing', kleur: 'rood', label: 'Vertraagd', waarde: lopend.filter(x => x.vertraagd).length, tel: { n: lopend.filter(x => x.vertraagd).length }, sub: 'klant is op de hoogte', klein: true })}
+        ${tegel({ ic: 'kalender', kleur: 'oranje', label: 'Montage komende 7 dagen', waarde: binnenkort.length, tel: { n: binnenkort.length }, sub: binnenkort.slice(0, 2).map(x => esc(x.naam.split(' ')[0]) + ' ' + datum(x.montage_datum)).join(', ') || 'geen', klein: true })}
+        ${tegel({ ic: 'vink', kleur: 'groen', label: 'Opgeleverd', waarde: r.length - lopend.length, tel: { n: r.length - lopend.length }, sub: 'in ' + pNaam(), klein: true })}
       </div>`,
     rijen: r, filters: ['Alles', 'Lopend', 'Vertraagd', 'Opgeleverd'],
     filterVeld: x => x.fase === 'opgeleverd' ? ['Opgeleverd'] : (x.vertraagd ? ['Lopend', 'Vertraagd'] : ['Lopend']),
     zoekVelden: ['naam', 'omschrijving', 'ordernummer', 'monteur'],
     kolommen: [
-      { kop: 'Klant', cel: x => `<b>${esc(x.naam)}</b><small>${esc(x.adres || '')}</small>` },
+      { kop: 'Klant', cel: x => `${klantLink(x.klant_id, x.naam)}<small>${esc(x.adres || '')}</small>` },
       { kop: 'Project', cel: x => `${esc(x.omschrijving)}<small>${x.ordernummer ? 'order ' + esc(x.ordernummer) : ''}${x.leverancier ? ' · ' + esc(x.leverancier) : ''}</small>` },
       { kop: 'Fase', cel: x => pil(...(FASE[x.fase] || [x.fase])) + (x.vertraagd && x.fase !== 'opgeleverd' ? ' ' + pil('Vertraagd', 'fout') : '') },
       { kop: 'Levering', cel: x => x.fase === 'opgeleverd' ? '<span style="color:var(--licht)">–</span>' : `${datumLang(x.verwachte_levering)}<small>${x.bevestigd ? 'bevestigd door leverancier' : 'nog niet bevestigd'}</small>` },
       { kop: 'Montage', cel: x => x.fase === 'opgeleverd' ? `opgeleverd ${datum(x.opgeleverd_op)}` : `${x.montage_datum ? datumLang(x.montage_datum) : 'nog plannen'}<small>${esc(x.monteur || '')}</small>` },
-      { kop: '', cel: x => x.fase !== 'opgeleverd' ? `<a class="knop knop-rand" href="${esc(x.link)}" target="_blank" rel="noopener">Vertraging doorgeven</a>` : '' }
+      { kop: '', cel: x => x.fase !== 'opgeleverd' ? frameKnop(x.link, 'Vertraging doorgeven') : '' }
     ]
   });
 }
+const sterren = (n) => '<span class="sterren">' + '★'.repeat(Math.round(n)) + '<span style="color:#E3DCD0">' + '★'.repeat(5 - Math.round(n)) + '</span></span>';
 async function pKlanten() {
   laden();
-  const r = await rpc('dashboard_lijst', pp({ soort: 'klanten' }));
+  const [r, rv] = await Promise.all([rpc('dashboard_lijst', pp({ soort: 'klanten' })), rpc('dashboard_reviews', pp())]);
   const scores = r.filter(x => x.score);
   const gem = scores.length ? scores.reduce((s, x) => s + x.score, 0) / scores.length : null;
-  const sterren = (n) => '<span class="sterren">' + '★'.repeat(Math.round(n)) + '<span style="color:#E3DCD0">' + '★'.repeat(5 - Math.round(n)) + '</span></span>';
+  const reviews = rv.reviews;
+  window._reviews = reviews; window._googleUrl = rv.google_url;
   tabelPagina({
-    titel: 'Klanten en reviews', sub: 'Tevreden klanten krijgen een cadeaukaart om door te sturen. Lage scores komen eerst bij de eigenaar.',
+    titel: 'Klanten en reviews', sub: 'Tevreden klanten krijgen een cadeaukaart om door te sturen. Lage scores komen eerst bij de eigenaar. Klik op een naam voor de klantkaart.',
+    rechts: rv.google_url ? `<a class="knop knop-rand" href="${esc(rv.google_url)}" target="_blank" rel="noopener">${IC.ster}Google-reviews</a>` : '',
     bovenaan: `<div class="raster r4">
         ${tegel({ ic: 'ster', label: 'Gemiddelde score', waarde: gem == null ? '–' : komma(gem) + ' ' + sterren(gem), sub: scores.length + (scores.length === 1 ? ' beoordeling' : ' beoordelingen') + ' in totaal', klein: true })}
-        ${tegel({ ic: 'ster', kleur: 'groen', label: 'Nieuwe beoordelingen', waarde: r.filter(x => x.review_in_periode).length, sub: 'in ' + pNaam(), klein: true })}
-        ${tegel({ ic: 'cadeau', kleur: 'oranje', label: 'Cadeaukaarten', waarde: r.filter(x => x.code).length, sub: 'klanten met een eigen code', klein: true })}
-        ${tegel({ ic: 'klanten', kleur: 'grijs', label: 'Via aanbeveling', waarde: r.filter(x => x.via).length, sub: 'nieuwe klanten in totaal', klein: true })}
+        ${tegel({ ic: 'ster', kleur: 'groen', label: 'Nieuwe beoordelingen', waarde: reviews.length, tel: { n: reviews.length }, sub: 'in ' + pNaam(), klein: true })}
+        ${tegel({ ic: 'cadeau', kleur: 'oranje', label: 'Cadeaukaarten', waarde: r.filter(x => x.code).length, tel: { n: r.filter(x => x.code).length }, sub: 'klanten met een eigen code', klein: true })}
+        ${tegel({ ic: 'klanten', kleur: 'grijs', label: 'Via aanbeveling', waarde: r.filter(x => x.via).length, tel: { n: r.filter(x => x.via).length }, sub: 'nieuwe klanten in totaal', klein: true })}
+      </div>
+      <div class="kaart mt"><h2>Reviews in ${pNaam()}</h2><p class="uitleg-kort">Bij elke review staat een reactie klaar om te kopiëren en onder de Google-review te zetten.</p>
+        ${reviews.length ? reviews.map((x, i) => `<div class="review"><div class="review-kop">${sterren(x.score)}<b>${klantLink(x.klant_id, x.naam)}</b><em>${datum(x.op)}${x.google ? ' · Google' : ' · tevredenheidsvraag'}</em>${x.geplaatst ? pil('Reactie geplaatst', 'goed') : ''}</div>
+          ${x.tekst || x.feedback ? `<p>${esc(x.tekst || x.feedback)}</p>` : '<p class="veld-hulp">Geen tekst geschreven.</p>'}
+          <div class="taak-knoppen links">${x.score <= 3 ? pil('Lage score: eerst bellen', 'fout') : ''}<button type="button" class="knop knop-rand" data-reactie="${i}">${IC.kopie}Reactie kopiëren</button>${rv.google_url ? `<a class="knop knop-rand" href="${esc(rv.google_url)}" target="_blank" rel="noopener">${IC.link}Naar Google-review</a>` : ''}</div></div>`).join('') : `<div class="leeg">Geen reviews in ${pNaam()}.</div>`}
       </div>`,
     rijen: r, filters: ['Alles', 'Met project', 'Met review', 'Aanbevolen'],
     filterVeld: x => [x.projecten ? 'Met project' : '', x.score ? 'Met review' : '', x.via ? 'Aanbevolen' : ''],
     zoekVelden: ['naam', 'woonplaats', 'email', 'code'],
     kolommen: [
-      { kop: 'Klant', cel: x => `<b>${esc(x.naam)}</b><small>${esc(x.woonplaats || '')}${x.afgemeld ? ' · wil geen mail meer' : ''}</small>` },
+      { kop: 'Klant', cel: x => `${klantLink(x.id, x.naam)}<small>${esc(x.woonplaats || '')}${x.afgemeld ? ' · wil geen mail meer' : ''}</small>` },
       { kop: 'Contact', cel: x => `${esc(x.telefoon || '')}<small>${esc(x.email || '')}</small>` },
       { kop: 'Omzet', getal: true, cel: x => x.omzet > 0 ? euro(x.omzet) : '<span style="color:var(--licht)">–</span>' },
       { kop: 'Score', cel: x => x.score ? pil('★ ' + x.score, x.score >= 4 ? 'goed' : 'fout') + (x.review ? `<small>${esc(x.review.slice(0, 90))}</small>` : '') : '' },
       { kop: 'Aanbeveling', cel: x => (x.code ? pil(x.code, 'merk') : '') + (x.aangebracht ? `<small>${x.aangebracht} klant${x.aangebracht > 1 ? 'en' : ''} aangebracht</small>` : '') + (x.via ? `<small>via ${esc(x.via)}</small>` : '') }
     ]
   });
+  document.querySelectorAll('[data-reactie]').forEach(b => b.addEventListener('click', () => reactiePopup(window._reviews[Number(b.dataset.reactie)])));
+}
+async function kopieer(tekst) {
+  try { await navigator.clipboard.writeText(tekst); return true; } catch (e) {
+    const t = document.createElement('textarea'); t.value = tekst; t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select();
+    let ok = false; try { ok = document.execCommand('copy'); } catch (e2) {} t.remove(); return ok;
+  }
+}
+async function reactiePopup(x) {
+  const p = openPopup({ titel: 'Reactie op de review van ' + x.naam, breed: true, html: `<div class="review-kop" style="margin-bottom:10px">${sterren(x.score)}<em>${datum(x.op)}</em></div>
+    ${x.tekst ? `<div class="citaat"><small>${esc(x.naam.split(' ')[0])} schreef</small>${esc(x.tekst)}</div>` : ''}
+    <label class="veld-label" for="reactie">Reactie om onder de review te zetten</label>
+    <textarea class="veld" id="reactie" rows="7">${esc(x.reactie || '')}</textarea>
+    <p id="r-status" class="veld-hulp">${x.reactie ? 'Je kunt de tekst nog aanpassen voor je kopieert.' : 'Claude schrijft de reactie, een paar seconden...'}</p>
+    <div class="popup-knoppen">${window._googleUrl ? `<a class="knop knop-rand" href="${esc(window._googleUrl)}" target="_blank" rel="noopener">${IC.link}Naar Google-review</a>` : ''}<button type="button" class="knop knop-hoofd" id="kopieer">${IC.kopie}Kopiëren</button></div>` });
+  p.querySelector('#kopieer').addEventListener('click', async () => {
+    const ok = await kopieer(p.querySelector('#reactie').value);
+    melding(ok ? 'Gekopieerd. Plak de tekst onder de Google-review.' : 'Kopiëren lukte niet, selecteer de tekst zelf');
+  });
+  if (!x.reactie) {
+    try {
+      const r = await n8nPost(REACTIE_URL, { id: x.id });
+      if (!r.ok) throw new Error(r.fout);
+      x.reactie = r.tekst; if ($('#popup') === p) { p.querySelector('#reactie').value = r.tekst; p.querySelector('#r-status').textContent = 'Je kunt de tekst nog aanpassen voor je kopieert.'; }
+    } catch (e) { if ($('#popup') === p) p.querySelector('#r-status').textContent = (e && e.message) || 'Dat lukte niet. Probeer het zo nog eens.'; }
+  }
 }
 
 // ---- Wat het oplevert ----
@@ -689,34 +974,47 @@ async function pHumanaise() {
   const netto = h.opbrengst - h.kosten;
   const keer = h.kosten ? h.opbrengst / h.kosten : 0;
   const deel = h.opbrengst > 0 ? Math.min(100, h.kosten / h.opbrengst * 100) : 100;
+  const opstart = h.opstart_in_periode ? Number(h.opstart) : 0;
+  const maandKosten = Number(h.maanden) * Number(h.per_maand);
   const automatisch = act.filter(a => a.automatisch).slice(0, 6);
+  const takenAantal = h.tijd_per_soort.reduce((s, t) => s + Number(t.aantal), 0);
   $('#hoofd').innerHTML = kop('Wat het oplevert', 'Wat Humanaise in deze periode heeft opgeleverd, na aftrek van de kosten.', true)
     + `<div class="held">
         <div class="kaart kpi uitgelicht"><div class="kpi-kop"><span class="ikoon">${IC.marge}</span>Opbrengst na aftrek van de kosten</div>
-          <div class="groot">${euro(netto)}</div><div class="sub">${h.kosten ? komma(keer) + ' keer terugverdiend' : 'nog geen kosten in deze periode'}</div>
-          <div class="verhouding" title="Kosten tegenover opbrengst"><div style="width:${deel}%;background:#5C6863"></div><div style="flex:1;background:var(--koper-licht)"></div></div>
+          <div class="groot" data-tel="${netto}" data-fmt="euro">${euro(netto)}</div><div class="sub">${h.kosten ? komma(keer) + ' keer terugverdiend' : 'nog geen kosten in deze periode'}</div>
+          <div class="verhouding" data-tip="Kosten ${euro(h.kosten)} tegenover opbrengst ${euro(h.opbrengst)}"><div style="width:${deel}%;background:#5C6863"></div><div style="flex:1;background:var(--koper-licht)"></div></div>
           <div class="legenda" style="color:#AEB8B3;margin-top:0"><span><i style="background:#5C6863"></i>Kosten ${euro(h.kosten)}</span><span><i style="background:var(--koper-licht)"></i>Opbrengst ${euro(h.opbrengst)}</span></div>
-          <div class="raster r2g" style="margin-top:22px;gap:10px"><div><div class="sub">Extra omzet</div><div style="font-size:21px;font-weight:700">${euro(h.omzet_humanaise)}</div></div><div><div class="sub">Tijd bespaard</div><div style="font-size:21px;font-weight:700">${komma(h.tijd_uren)} uur</div></div></div></div>
+          <div class="kosten-blok">
+            <div><span>Opstartkosten (eenmalig)</span><b>${h.opstart_in_periode ? euro(h.opstart) : '<span class="tip-grijs">al eerder betaald</span>'}</b></div>
+            <div><span>Maandbedrag ${euro(h.per_maand)} × ${h.maanden} ${Number(h.maanden) === 1 ? 'maand' : 'maanden'}</span><b>${euro(maandKosten)}</b></div>
+            <div class="streep"><span>Kosten Humanaise in deze periode</span><b>${euro(opstart + maandKosten)}</b></div>
+          </div>
+          <div class="raster r2g" style="margin-top:18px;gap:10px"><div><div class="sub">Extra omzet</div><div style="font-size:21px;font-weight:700" data-tel="${h.omzet_humanaise}" data-fmt="euro">${euro(h.omzet_humanaise)}</div></div><div><div class="sub">Extra brutomarge</div><div style="font-size:21px;font-weight:700" data-tel="${h.marge_humanaise}" data-fmt="euro">${euro(h.marge_humanaise)}</div></div></div></div>
+        <div class="kaart"><div class="kpi-kop"><span class="ikoon ik-grijs">${IC.klok}</span>Bespaarde uren</div>
+          <div class="raster r2g" style="gap:10px;margin:12px 0 18px"><div><div class="groot" style="color:var(--inkt)" data-tel="${h.tijd_uren}" data-fmt="uur">${komma(h.tijd_uren)} uur</div><div class="sub">${getal(takenAantal)} taken deed het systeem zelf</div></div>
+            <div><div class="groot" style="color:var(--groen)" data-tel="${h.tijd_eur}" data-fmt="euro">${euro(h.tijd_eur)}</div><div class="sub">aan loonkosten, ${euro(h.uurtarief)} per uur</div></div></div>
+          ${balken(h.tijd_per_soort.slice(0, 6).map(t => [t.omschrijving, Number(t.uren), komma(t.uren) + ' u']), '', '#66706B')}</div>
+      </div>
+      <div class="raster r2g mt">
         <div class="kaart"><h2>Zo is het berekend</h2><p class="uitleg-kort">${kortDatum(h.van, true)} t/m ${kortDatum(h.tot, true)}</p><div class="som">
           <div>Extra brutomarge uit aanbevelingen en teruggewonnen klanten</div><div>${euro(h.marge_humanaise)}</div>
           <div>Bespaarde tijd: ${komma(h.tijd_uren)} uur × ${euro(h.uurtarief)}</div><div>${euro(h.tijd_eur)}</div>
           <div class="streep">Totale opbrengst</div><div class="streep">${euro(h.opbrengst)}</div>
-          <div>Kosten Humanaise (${h.opstart_in_periode ? 'opstart plus ' : ''}${komma(h.maanden)} maand × ${euro(h.per_maand)})</div><div>− ${euro(h.kosten)}</div>
-          <div class="streep"><b>Netto</b></div><div class="streep">${euro(netto)}</div></div></div>
-      </div>
-      <div class="raster r2g mt">
-        <div class="kaart"><h2>Waar de tijd bespaard werd</h2><p class="uitleg-kort">Uren werk die het systeem overnam.</p>${balken(h.tijd_per_soort.slice(0, 7).map(t => [t.omschrijving, Number(t.uren), komma(t.uren) + ' u']))}</div>
+          <div>Opstartkosten (eenmalig)</div><div>− ${euro(opstart)}</div>
+          <div>Maandbedrag: ${h.maanden} × ${euro(h.per_maand)}</div><div>− ${euro(maandKosten)}</div>
+          <div class="streep"><b>Netto</b></div><div class="streep">${euro(netto)}</div></div>
+          <p class="uitleg">Het maandbedrag telt per begonnen maand, zoals het gefactureerd wordt. De opstartkosten tellen alleen mee als de start (${kortDatum(h.start, true)}) in de gekozen periode valt.</p></div>
         <div class="kaart"><h2>Extra opdrachten</h2><p class="uitleg-kort">Klanten die zonder Humanaise waarschijnlijk niet waren gekomen.</p>
           ${balken(h.per_bron.map(b => [(BRON[b.bron] || b.bron) + ' (' + b.aantal + ')', Number(b.omzet), euroKort(b.omzet)]))}
           <div class="raster r2g mt" style="gap:10px">
-            ${tegel({ ic: 'cadeau', label: 'Cadeaukaarten', waarde: h.aanbevelingen.kaarten_verstuurd, sub: `${h.aanbevelingen.bekeken}× geopend, ${h.aanbevelingen.aanvragen} ${h.aanbevelingen.aanvragen === 1 ? 'aanvraag' : 'aanvragen'}`, klein: true })}
-            ${tegel({ ic: 'terug', kleur: 'groen', label: 'Terugwinnen', waarde: h.terugwinnen.teruggekomen, sub: `keer teruggekomen, ${h.terugwinnen.redenen_vastgelegd} redenen vastgelegd`, klein: true })}
+            ${tegel({ ic: 'cadeau', label: 'Cadeaukaarten', waarde: h.aanbevelingen.kaarten_verstuurd, tel: { n: h.aanbevelingen.kaarten_verstuurd }, sub: `${h.aanbevelingen.bekeken}× geopend, ${h.aanbevelingen.aanvragen} ${h.aanbevelingen.aanvragen === 1 ? 'aanvraag' : 'aanvragen'}`, klein: true })}
+            ${tegel({ ic: 'terug', kleur: 'groen', label: 'Terugwinnen', waarde: h.terugwinnen.teruggekomen, tel: { n: h.terugwinnen.teruggekomen }, sub: `keer teruggekomen, ${h.terugwinnen.redenen_vastgelegd} redenen vastgelegd`, klein: true })}
           </div></div>
       </div>
       <div class="kaart mt"><h2>Wat het systeem net deed</h2><p class="uitleg-kort">De laatste taken die vanzelf gingen.</p>
         ${automatisch.length ? automatisch.map(a => `<div class="taak"><span class="ikoon ik-groen">${IC.vink}</span><div class="taak-tekst"><b style="font-weight:500">${esc(a.omschrijving)}</b><em>${a.naam ? esc(a.naam) + ' · ' : ''}${geleden(a.tijdstip)}</em></div></div>`).join('') : '<div class="leeg">Nog niets in deze periode.</div>'}</div>
       <p class="uitleg">Uurtarief ${euro(h.uurtarief)}: loonkosten van een administratief medewerker met ongeveer 7 jaar ervaring (± € 3.200 bruto per maand, plus vakantiegeld en werkgeverslasten, gedeeld door ± 1.700 werkbare uren). De minuten per taak zijn een voorzichtige schatting. Extra marge telt alleen opdrachten die via een aanbeveling of terugwinactie binnenkwamen.</p>`;
-  koppelPeriode();
+  koppelPeriode(); telOp();
 }
 
 // ---- Vraag het je bedrijf ----
